@@ -10,7 +10,7 @@ An offline, ad-free piano tiles rhythm game with an Indian heart, built with Flu
   <img src="store/screenshots/iphone/06_result.png" width="19%">
 </p>
 
-- Package / bundle ID: `com.bollywood.pianorush`
+- Android package: `com.bollywood.pianorush` · iOS bundle ID: `com.libaasmahal.pianorush` (Libaas Mahal team)
 - Flutter 3.47 / Dart 3.13, Android 5.0+ (minSdk 21), iOS 15+ (iPhone and iPad, portrait)
 - Privacy policy: <https://sameer348.github.io/Piano-Rush/privacy.html>
 - No ads, no analytics, no accounts, **no Android permissions at all**
